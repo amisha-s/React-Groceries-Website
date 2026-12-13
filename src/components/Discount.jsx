@@ -1,0 +1,23 @@
+import React from 'react'
+import Button from './Button'
+import FreshFruits from '../assets/fresh-fruits.png'
+
+const Discount = () => {
+  return (
+    <>
+    <section className='bg-zinc-100 bg-right bg-contain bg-no-repeat' style={{backgroundImage:`url(${FreshFruits})`}}>
+        <div className='max-w-[1400px] mx-auto px-10 py-10 flex md:flex-row flex-col'>
+        <span className='md:text-9xl text-5xl text-orange-500 font-bold transform md:-rotate-90 rotate-0 h-fit md:self-center'>20%</span>
+        <div className='max-w-[600px]'>
+            <h3 className='md:text-7xl text-4xl text-zinc-800 font-bold '>First Discount Order</h3>
+            <p className='text-zinc-600 my-6'>Enjoy an exclusive first order discount on our grocery website! Shop fresh essentials and save big on your first purchase.</p>
+            <Button content="Get A Discount"/>
+        </div>
+        </div>
+
+    </section>
+    </>
+  )
+}
+
+export default Discount

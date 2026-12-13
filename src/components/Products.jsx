@@ -21,7 +21,7 @@ const Products = () => {
     <section>
       <div className="max-w-[1400px] mx-auto px-10 py-20">
         <Heading highlight="Our" content="Products" />
-        <div className="flex gap-3 justify-center mt-10">
+        <div className="flex flex-wrap gap-3 justify-center mt-10">
           {categories.map((item) => {
             return (
               <button
@@ -38,7 +38,7 @@ const Products = () => {
             );
           })}
         </div>
-          <div className="grid grid-cols-4 gap-9 mt-20">
+          <div className="grid md:grid-cols-4 grid-cols-1 gap-9 mt-20">
             {renderCards}
           </div>
           <div className="mt-15 mx-auto w-fit">
