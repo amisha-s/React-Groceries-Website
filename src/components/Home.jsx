@@ -6,6 +6,7 @@ import Values from './Values'
 // import Products from './Products'
 import Products from "./Products.jsx";
 import Discount from './Discount.jsx'
+import Process from './Process.jsx'
 
 const Home = () => {
   return (
@@ -16,6 +17,7 @@ const Home = () => {
       <Values/>
       <Products/>
       <Discount/>
+      <Process/>
     </div>
   )
 }
