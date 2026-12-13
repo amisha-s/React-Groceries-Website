@@ -8,7 +8,7 @@ const Values = () => {
     .filter((item) => [1, 2].includes(item.id))
     .map((item) => {
       return (
-        <div className="flex md:flex-row-reverse items-center gap-7 mb-5">
+        <div   key={item.id} className="flex md:flex-row-reverse items-center gap-7 mb-5">
           <div >
             <span className=" flex justify-center items-center text-3xl bg-gradient-to-b from-orange-400 to-orange-500 w-15 h-15 rounded-full p-2">
               {item.icon}
@@ -25,7 +25,7 @@ const Values = () => {
     .filter((item) => [3, 4].includes(item.id))
     .map((item) => {
       return (
-        <div className="flex items-center gap-7 mb-5  ">
+        <div key={item.id} className="flex items-center gap-7 mb-5  ">
           <div>
             <span className=" flex justify-center items-center text-3xl bg-gradient-to-b from-orange-400 to-orange-500 w-15 h-15 rounded-full">
               {item.icon}

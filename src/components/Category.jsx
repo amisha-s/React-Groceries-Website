@@ -8,7 +8,7 @@ import Button from "../components/Button"
 const Category = () => {
     const renderedContent=category.map((cards)=>{
         return(
-            <div className='flex-1 basis-[300px]'>
+            <div key={cards.id} className='flex-1 basis-[300px]'>
                 <div className='w-full min-h-[30vh] relative -mb-10'>
                     <img src={cards.image} className='absolute bottom-0'></img>
                 </div>
