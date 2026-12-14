@@ -7,6 +7,8 @@ import Values from './Values'
 import Products from "./Products.jsx";
 import Discount from './Discount.jsx'
 import Process from './Process.jsx'
+import Testimonial from './Testimonial.jsx'
+import Footer from './Footer.jsx'
 
 const Home = () => {
   return (
@@ -18,6 +20,8 @@ const Home = () => {
       <Products/>
       <Discount/>
       <Process/>
+      <Testimonial/>
+      <Footer/>
     </div>
   )
 }
