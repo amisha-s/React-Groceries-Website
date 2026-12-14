@@ -13,7 +13,7 @@ import { BsTruck } from "react-icons/bs";
 const Process = () => {
   const renderSteps = steps.map((step) => {
     return (
-        <div className={`flex-1 ${step.id % 2 === 0 ? "lg:-mt-50" : ""}`}>
+        <div className={`flex-1 ${step.id % 2 === 0 ? "lg:-mt-50" : ""}`} key={step.id}>
         <span className=" flex w-18 h-18 rounded-full justify-center items-center  text-7xl outline-[3px] outline-offset-7 outline-zinc-800 outline-dotted">{step.number}</span>
         <div className="flex mt-10 gap-3">
           <div  className="bg-orange-500 text-white items-center justify-center flex text-3xl w-15 h-15 rounded-full" >{step.icon}</div>
