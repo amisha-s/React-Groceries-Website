@@ -4,6 +4,7 @@ import FruitVeggies from "../assets/fruits-and-veggies.png"
 import DairyEggs from "../assets/dairy-and-eggs.png";
 import MeatSeaFood from "../assets/meat-and-seafood.png";
 import Button from "../components/Button"
+import { Link } from 'react-router-dom';
 
 const Category = () => {
     const renderedContent=category.map((cards)=>{
@@ -15,7 +16,8 @@ const Category = () => {
                 <div className='bg-zinc-100 pt-17 p-8 rounded-xl'>
                     <h3 className='text-zinc-800 text-3xl font-bold'>{cards.title}</h3>
                     <p className='mt-3 mb-9 text-zinc-600'>{cards.description}</p>
-                    <Button content="See All"/>
+                    {/* <Button content="See All"/> */}
+                    <Link to={cards.path} className='bg-gradient-to-b from-orange-400 to-orange-500 text-white px-8 py-3 rounded-lg text-lg hover:scale-105'>See All</Link>
                 </div>
             </div>
         )
@@ -39,18 +41,21 @@ const category=[
         id:1,
         title:"Fruits & Veggies",
         description:"Fresh, organic produce sourced daily from local farms. Explore a wide range of seasonal fruits and crisp vegetables.",
-        image:FruitVeggies
+        image:FruitVeggies,
+        path:"/fruitsVeggies"
     },
     {
         id:2,
         title:"Dairy & Eggs",
         description:"Wholesome dairy products and free-range eggs. From creamy milk and yogurt to artisanal cheeses.",
-        image:DairyEggs
+        image:DairyEggs,
+        path:"/dairyEggs"
     },
      {
         id:3,
         title:"Meat & SeaFood",
         description:"High-quality, responsibly sourced meat and seafood. Choose from fresh cuts, marinated options, and more.",
-        image:MeatSeaFood
+        image:MeatSeaFood,
+        path:"/seaFood"
     }
 ]

@@ -3,6 +3,7 @@ import Heading from "./Heading";
 import products from "../components/products"
 import Cards from "./Cards";
 import Button from "./Button";
+import { Link } from "react-router-dom";
 
 
 const Products = () => {
@@ -42,7 +43,8 @@ const Products = () => {
             {renderCards}
           </div>
           <div className="mt-15 mx-auto w-fit">
-            <Button content="View All"></Button>
+            {/* <Button content="View All"></Button> */}
+            <Link to="/allProducts" className="bg-gradient-to-b from-orange-400 to-orange-500 text-white px-8 py-3 rounded-lg text-lg hover:scale-105">View All</Link>
           </div>
       </div>
     </section>
