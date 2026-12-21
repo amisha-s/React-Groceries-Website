@@ -4,14 +4,14 @@ import { FaPlus } from 'react-icons/fa';
 import Button from "../components/Button.jsx"
 
 
-const Cards = ({item,addToCart}) => {
+const Cards = ({item,addToCart,wishlist}) => {
      console.log("Card item:", item);
   return (
     <div className='bg-zinc-100 p-5'>
       <div className='flex justify-between'>
-        <span className='text-3xl text-zinc-300'>
+        <button className='text-3xl text-zinc-300' onClick={()=>wishlist(item)}>
             <FaHeart/>
-        </span>
+        </button>
         <button className='bg-gradient-to-b from-orange-400 to-orange-500 text-white px-3 py-3 text-xl rounded-lg'onClick={()=>addToCart(item)}><FaPlus/></button>
       </div>
       <div className='w-full h-50'>

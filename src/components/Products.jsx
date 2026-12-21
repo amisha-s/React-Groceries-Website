@@ -6,7 +6,7 @@ import Button from "./Button";
 import { Link } from "react-router-dom";
 
 
-const Products = ({addToCart}) => {
+const Products = ({addToCart, wishlist}) => {
   const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
   const [activeTab, setActiveTab] = useState("All");
 
@@ -14,7 +14,7 @@ const Products = ({addToCart}) => {
 
   const renderCards=filteredItems.slice(0,8).map((item)=>{
     return(
-        <Cards key={item.id} item={item} addToCart={addToCart}/>
+        <Cards key={item.id} item={item} addToCart={addToCart}  wishlist={wishlist}/>
     )
   })
 

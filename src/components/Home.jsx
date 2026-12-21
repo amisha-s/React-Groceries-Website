@@ -10,11 +10,14 @@ import Process from "./Process.jsx";
 import Testimonial from "./Testimonial.jsx";
 import Footer from "./Footer.jsx";
 import Cart from "./Cart.jsx";
+import Wishlist from "./Wishlist.jsx";
 
 const Home = () => {
   const [showCart, setShowCart] = useState(false);
   const [addToCartItems, setAddToCartItems] = useState([]);
-  const [addToWishlist,setAddWishlist]
+  const [addToWishlist,setAddWishlist] =useState([])
+  const [showWishlist,setShowWishlist]=useState(false);
+
 
   const addToCart = (product) => {
     const duplicateElement = addToCartItems.find(
@@ -39,16 +42,20 @@ const Home = () => {
   const deleteCartItems = (item) => {
     setAddToCartItems(addToCartItems.filter((product)=>product.id!== item.id))
   };
+const wishlist = (product) => {
+  setAddWishlist((prev) => [...prev, product]);
+};
+
    const totalItems = addToCartItems.reduce((acc, item) => acc + item.quantity, 0);
   const calculateShipping=totalItems * 2;
   const orderTotal=calculateShipping+calculateSubTotal;
   return (
     <div>
-      <Navbar setShowCart={setShowCart} />
+      <Navbar setShowCart={setShowCart} setShowWishlist={setShowWishlist} />
       <Hero />
       <Category />
       <Values />
-      <Products addToCart={addToCart} />
+      <Products addToCart={addToCart} wishlist={wishlist} />
       <Discount />
       <Process />
       <Testimonial />
@@ -64,6 +71,7 @@ const Home = () => {
         orderTotal={orderTotal}
       />
       <Footer />
+      <Wishlist setShowWishlist={setShowWishlist} showWishlist={showWishlist} addToWishlist={addToWishlist}/>
     </div>
   );
 };

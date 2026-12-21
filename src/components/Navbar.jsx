@@ -4,7 +4,7 @@ import { HiMiniShoppingBag } from "react-icons/hi2";
 import { IoSearch } from "react-icons/io5";
 import { GiHamburgerMenu } from "react-icons/gi";
 
-const Navbar = ({setShowCart}) => {
+const Navbar = ({setShowCart, setShowWishlist}) => {
   const [showMenu,setShowMenu]=useState(false);
   const [isScroll,setIsScroll]=useState(false);
   const toggle=()=>{
@@ -43,7 +43,7 @@ const Navbar = ({setShowCart}) => {
                 <input type="text" name="text" id="text" placeholder="Search" autoComplete="off" className="flex-1 h-[5vh] px-3 focus:outline-none" />
                 <button className="bg-orange-500 text-white w-10 h-10 flex justify-center items-center rounded-full text-xl"><IoSearch/></button>
             </div>
-            <a href="#" className="text-2xl text-zinc-800"> <GoHeartFill/></a>
+            <a href="#" className="text-2xl text-zinc-800" onClick={()=>setShowWishlist(true)}> <GoHeartFill/></a>
              <a href="#" className="text-2xl text-zinc-800" onClick={()=>setShowCart(true)}> <HiMiniShoppingBag/></a>
              <a href="#" className="text-zinc-800 text-2xl md:hidden"  ><GiHamburgerMenu /></a>
        
